@@ -1,3 +1,5 @@
+_This is accurate as of v18.0.0 of rtfeldman's CSS._
+
 # Overlapping keywords are usually differentiated with underscores.
 
 In this fork...
