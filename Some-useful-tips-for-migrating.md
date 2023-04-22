@@ -18,6 +18,7 @@ display flex_
 
 You will find this in various different keywords, such as `left_`, `contain_`, etc. If a keyword value is no longer working when you try to migrate, it's probably this.
 
+----
 
 # List-based properties are differentiated with `Many`.
 
