@@ -38,4 +38,15 @@ filterMany [] -- filter: unset;
 
 filterMany [ invert (pct 70), sepia(pct 50) ] -- filter: invert(70%) sepia(50%);
 
-```
+
+----
+
+# Some deprecated things have been removed.
+
+If a property is either deprecated, exclusive to a certain browser engine, or both, then I may have removed it when making my fork.
+
+These include:
+- `clip` property
+- `textStroke` and derivatives
+- `zoom`
+- `textDecorationSkip`
